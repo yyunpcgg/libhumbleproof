@@ -37,18 +37,32 @@ void digit_sum() {
     (void)total;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
 extern "C" int clever_orbit();
-extern "C" void lunar_harbor();
-extern "C" void frost_willow();
-extern "C" void vivid_boulder();
+extern "C" void brisk_ember();
+extern "C" void placid_delta();
 
 int main() {
     small_factorial();
     sum_range();
     sort_small();
     digit_sum();
-    lunar_harbor();
-    frost_willow();
-    vivid_boulder();
+    count_multiples();
+    square_value();
+    brisk_ember();
+    placid_delta();
     return clever_orbit();
 }
