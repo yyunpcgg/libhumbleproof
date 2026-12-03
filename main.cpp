@@ -51,9 +51,28 @@ void square_value() {
     (void)square;
 }
 
+void greatest_divisor() {
+    int a = 48, b = 18;
+    while (b != 0) {
+        int t = a % b;
+        a = b;
+        b = t;
+    }
+    (void)a;
+}
+
+void balanced_sum() {
+    int left = 1 + 2 + 3;
+    int right = 4 + 2;
+    bool balanced = (left == right);
+    (void)balanced;
+}
+
 extern "C" int clever_orbit();
-extern "C" void brisk_ember();
-extern "C" void placid_delta();
+extern "C" void radiant_canyon();
+extern "C" void still_boulder();
+extern "C" void lunar_harbor();
+extern "C" void swift_meadow();
 
 int main() {
     small_factorial();
@@ -62,7 +81,11 @@ int main() {
     digit_sum();
     count_multiples();
     square_value();
-    brisk_ember();
-    placid_delta();
+    greatest_divisor();
+    balanced_sum();
+    radiant_canyon();
+    still_boulder();
+    lunar_harbor();
+    swift_meadow();
     return clever_orbit();
 }
